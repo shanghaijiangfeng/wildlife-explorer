@@ -1,0 +1,15 @@
+# Generated bundles and archives
+Savanna-Explorer.zip
+Wildlife-Explorer.zip
+
+# Browser preview screenshots
+*.png
+
+# Local test/runtime output
+node_modules/
+*.log
+
+# OS/editor files
+Thumbs.db
+.DS_Store
+.vscode/

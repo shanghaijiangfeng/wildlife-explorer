@@ -1,0 +1,9 @@
+{
+  "description":"荒野探险家 · 斜俯视草原",
+  "minigameRoot":"wx/",
+  "miniprogramRoot":"wx/",
+  "compileType":"game",
+  "appid":"touristappid",
+  "projectname":"Wildlife-Savanna",
+  "setting":{"es6":true,"minified":true,"postcss":false}
+}
